@@ -5,4 +5,4 @@ A free, standalone interval timer designed for Android home-screen installation 
 ## Install
 Enable GitHub Pages from main / (root), then open the site in Chrome and choose Add to home screen → Install. Load once online for offline support.
 
-Built-in synthesized bell, countdown and claps require no network or audio files. Optional custom bell and countdown files are loaded from the device in Options and stored locally in IndexedDB, not uploaded. Android may suspend sound/timing when the browser is backgrounded or the screen locks. Keep it open for reliable cues. No ads, tracking, accounts, or external libraries.
+The original edited boxing bell and countdown recordings are bundled as compact Ogg Opus audio and cached for offline playback. Synthesized cues remain available as a fallback; halfway claps are synthesized. Optional custom bell and countdown files are loaded from the device in Options and stored locally in IndexedDB, not uploaded. Android may suspend sound/timing when the browser is backgrounded or the screen locks. Keep it open for reliable cues. No ads, tracking, accounts, or external libraries.
